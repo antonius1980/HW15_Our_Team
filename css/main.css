@@ -1,0 +1,58 @@
+.btn {
+  padding: 10px 20px;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100vh;
+  font-family: serif;
+  font-size: 17px;
+  background: linear-gradient(#eee, #f5f5f5);
+}
+
+.container {
+  max-width: 1140px;
+}
+.container_half {
+  max-width: 570px;
+}
+
+.header {
+  padding: 28px 0;
+  background: #434c43;
+  color: #fcccfc;
+}
+.header__title {
+  position: relative;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.headertest {
+  color: red;
+}
+
+.title {
+  font-size: 18px;
+}
+.title__logo {
+  width: 44px;
+  height: 44px;
+}
+
+.btn_red {
+  background-color: #ef1010;
+  transition: all 0.5ms;
+}
+.btn_red--darker {
+  background-color: rgb(191.2, 12.8, 12.8);
+}
+
+.section_2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}/*# sourceMappingURL=main.css.map */

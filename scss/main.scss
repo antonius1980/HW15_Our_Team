@@ -1,0 +1,77 @@
+
+@import 'vars';
+@import 'fonts';
+@import 'extends';
+@import 'mixins';
+
+* {
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
+}
+
+html, body {
+	min-height: 100vh;
+	font-family: $font-family-main;
+	font-size: $font-size-main;
+	background: #fff;
+}
+
+.container {
+	width: 100%;
+	max-width: $container-width;
+	margin: 0 auto;
+	padding: 0 70px 65px;
+
+	&_half {
+		max-width: $container-width / 2;
+	}
+}
+
+.header {
+padding: 28px 0;
+background: #434c43;
+color: #fcccfc;
+
+	&__title {
+		position: relative;
+		font-size: 2rem;
+		font-weight: 700;
+	}
+
+	&test {
+		color:red;
+	}
+
+
+}
+
+.title {
+	font-size: 18px;
+
+	&__logo {
+		width: 44px;
+		height: 44px;
+	}
+}
+
+.btn {
+	@extend %btn-shared;
+
+	&_red {
+		//@extend .btn;
+		background-color: #ef1010;
+		transition: all 0.5ms;
+
+		&--darker {
+			
+			background-color: darken(#ef1010, 10%);
+		}
+	
+	}
+
+}
+
+.section_2 {
+	@include flex-center(space-between, center);
+}

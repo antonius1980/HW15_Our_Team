@@ -1,52 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Lesson_15 SCSS</title>
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Lesson_15 Homework - Our Team</title>
+		<link rel="shortcut icon" href="./assets/img/small/bonfire-sharp.svg" type="image/x-icon">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link
 			href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,700;1,700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,900;1,900&display=swap"
-			rel="stylesheet" />
-		<link rel="stylesheet" href="./css/main.css" />
+			rel="stylesheet">
+		<link rel="stylesheet" href="./css/main.css">
 	</head>
 	<body>
-		<div class="container">
+		<div class="container primary-container">
 			<header class="header">
-				<h1 class="title-1 header-title header__title-1">The geniuses behind our work</h1>
-				<h2 class="title-2 header-title header__title-2">Our Team</h2>
+				<h1 class="title-1 header__title header__title-1">The geniuses behind our work</h1>
+				<h2 class="title-2 header__title header__title-2 header__title-2--decorated-after">Our Team</h2>
 			</header>
 			<main class="main">
 				<section class="section team-member-section">
 					<div class="col col-userpic team-member-section__col">
-						<img src="./assets/img/photo.jpg" alt="User photo" class="col-userpic__img" />
+						<picture class="col-userpic__outer">
+							<img src="./assets/img/user-photo.webp" title="User photo" class="col-userpic__img">
+						</picture>
 					</div>
 					<div class="col col-userinfo team-member-section__col">
-						<h3 class="title-3 section-title user-title col-userinfo__title-3">Sahariar Kabir</h3>
+						<h3 class="title-3 section-title user-title col-userinfo__title-3 col-userinfo__title-3--decorated-after">
+							Sahariar Kabir
+						</h3>
 						<h4 class="title-4 section-title-4 col-userinfo__title-4">Frontend Developer</h4>
 						<ul class="col-userinfo__social social">
 							<li class="social__item">
-								<a href="" class="social__link">
-                                    <img src="" alt="" class="social__icon" />
-                                </a>
+								<a href="#" class="social__link" title="Facebook">
+									<svg class="social__icon">
+										<use xlink:href="./assets/img/small/facebook.svg"></use>
+									</svg>
+								</a>
 							</li>
 							<li class="social__item">
-								<a href="" class="social__link">
-                                    <img src="" alt="" class="social__icon" />
-                                </a>
+								<a href="#" class="social__link" title="Twitter">
+									<svg class="social__icon">
+										<use xlink:href="./assets/img/small/twitter.svg"></use>
+									</svg>
+								</a>
 							</li>
 							<li class="social__item">
-								<a href="" class="social__link">
-                                    <img src="" alt="" class="social__icon" />
-                                </a>
+								<a href="#" class="social__link" title="Dead Google+">
+									<svg class="social__icon">
+										<use xlink:href="./assets/img/small/google+.svg"></use>
+									</svg>
+								</a>
 							</li>
 							<li class="social__item">
-								<a href="" class="social__link">
-                                    <img src="" alt="" class="social__icon" />
-                                </a>
+								<a href="#" class="social__link" title="Linkedin">
+									<svg class="social__icon">
+										<use xlink:href="./assets/img/small/linkedin.svg"></use>
+									</svg>
+								</a>
 							</li>
 						</ul>
+						<p class="content col-userinfo__content col-userinfo__content--decorated-after">
+							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis cursus dui sit amet ligula efficitur, sit amet
+							lacinia massa dictum. Etiam accumsan felis a nunc facilisis, ut euismod lacus placerat. Praesent rutrum eget
+							massa a convallis. Nam vitae augue malesuada, accumsan mauris ut, consectetur.
+						</p>
+						<button type="button" class="button">view profile</button>
 					</div>
 				</section>
 			</main>
